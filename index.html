@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f52ba" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="福建打卡" />
+    <title>福建自驾打卡</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="trip-hero">
+        <div class="hero-copy">
+          <p class="eyebrow">6月17日-21日</p>
+          <h1>福建自驾打卡</h1>
+          <p>中山出发，云霄休整，湄洲岛、泉州、厦门、鼓浪屿一路收尾。</p>
+        </div>
+        <div class="progress-card" aria-live="polite">
+          <div class="progress-ring" id="progressRing">
+            <span id="progressPercent">0%</span>
+          </div>
+          <div>
+            <strong id="progressCount">0 / 18</strong>
+            <span>已完成打卡</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="route-strip" aria-label="全程路线">
+        <h2>全程路线</h2>
+        <div id="routeList" class="route-list"></div>
+      </section>
+
+      <section class="day-tabs" aria-label="行程日期切换" id="dayTabs"></section>
+
+      <section class="day-panel" id="dayPanel" aria-live="polite"></section>
+
+      <section class="budget-panel" aria-label="预算汇总">
+        <div>
+          <span>已知预算</span>
+          <strong id="budgetTotal">¥950</strong>
+        </div>
+        <button class="ghost-button" type="button" id="resetButton">重置打卡</button>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="快速切换">
+      <button type="button" data-jump="route">路线</button>
+      <button type="button" data-jump="checkins">打卡</button>
+      <button type="button" data-jump="budget">预算</button>
+      <button type="button" data-jump="image">原图</button>
+    </nav>
+
+    <div class="image-viewer" id="imageViewer" hidden>
+      <button type="button" id="closeViewer" aria-label="关闭原图">关闭</button>
+      <img id="viewerImage" alt="行程原图" />
+    </div>
+
+    <script src="app-data.js"></script>
+    <script src="app-state.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
