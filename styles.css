@@ -10,6 +10,10 @@
   --soft: #eff7ff;
   --mint: #e6f8f4;
   --sun: #ffb84d;
+  --coral: #ff6b7a;
+  --coral-deep: #e94d62;
+  --coral-soft: #fff1f3;
+  --coral-line: #ffb8c1;
   --safe-bottom: env(safe-area-inset-bottom, 0px);
 }
 
@@ -390,8 +394,22 @@ h1 {
 }
 
 .checkin-card.is-done {
-  border-color: rgba(12, 140, 168, 0.45);
-  background: linear-gradient(180deg, #f0fffb, #ffffff);
+  border-color: var(--coral-line);
+  background: linear-gradient(180deg, var(--coral-soft), #ffffff);
+  box-shadow: 0 10px 22px rgba(255, 107, 122, 0.13);
+}
+
+.checkin-card.is-done .icon-chip {
+  background: #ffe8ec;
+  color: var(--coral-deep);
+}
+
+.checkin-card.is-done .done-mark {
+  background: var(--coral);
+}
+
+.checkin-card.is-done strong {
+  color: #7c2633;
 }
 
 .checkin-top {
